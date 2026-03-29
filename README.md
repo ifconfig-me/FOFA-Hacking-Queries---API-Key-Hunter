@@ -11,7 +11,6 @@ A curated collection of FOFA search queries designed to help security researcher
 Simply copy and paste any of the following queries into the FOFA search bar. These queries leverage various FOFA syntaxes, including:
 
 - `body`: Searches for specific text within the content of indexed pages.
-- `filename`: Searches within files of a specific name.
 - `directory`: Searches within a specific directory path.
 - `||`: OR operator
 - `&&`: AND operator
@@ -128,10 +127,10 @@ body="TWILIO_ACCOUNT_SID" || body="TWILIO_AUTH_TOKEN"
 
 ### Generic / Provider-Agnostic Strategies
 ```fofa
-filename="config.json" && body="\"api_key\""
+"config.json" && body="\"api_key\""
 ```
 ```fofa
-filename="main.js" && body="apiKey"
+js_name="main.js" && body="apiKey"
 ```
 ```fofa
 body="Authorization: Bearer sk-"
